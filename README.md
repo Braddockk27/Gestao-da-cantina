@@ -1,2 +1,2 @@
-# Gest-o-da-cantina
+# Gestao-da-cantina
 Projeto de desenvolvimento do técnico escolar de ADS
